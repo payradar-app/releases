@@ -1,22 +1,22 @@
 [
     {
+        "version_code": 14,
+        "version_name": "1.3.9",
+        "release_notes": "• Исправлено получение цен для некоторых локаций, в том числе для Узбекистана и Грузии.\n• Исправлен вход через Яндекс ID. Теперь можно запросить код по СМС вместо пуш-уведомления или войти по адресу электронной почты.\n• Добавлены переводы на английский, узбекский, грузинский и румынский языки. Выбрать язык можно в настройках приложения.",
+        "split_apks": {
+            "arm64-v8a": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.9/payradar-1.3.9-github-arm64-v8a.apk",
+            "armeabi-v7a": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.9/payradar-1.3.9-github-armeabi-v7a.apk"
+        },
+        "universal_apk": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.9/payradar-1.3.9-github-universal.apk"
+    },
+    {
         "version_code": 13,
         "version_name": "1.3.8",
         "release_notes": "• Исправление входа через Яндекс ID.",
         "split_apks": {
-          "arm64-v8a": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.8/payradar-1.3.8-github-arm64-v8a.apk",
-          "armeabi-v7a": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.8/payradar-1.3.8-github-armeabi-v7a.apk"
+            "arm64-v8a": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.8/payradar-1.3.8-github-arm64-v8a.apk",
+            "armeabi-v7a": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.8/payradar-1.3.8-github-armeabi-v7a.apk"
         },
         "universal_apk": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.8/payradar-1.3.8-github-universal.apk"
-    },
-    {
-        "version_code": 12,
-        "version_name": "1.3.7",
-        "release_notes": "• Исправление обнаруженных багов и ошибок.",
-        "split_apks": {
-          "arm64-v8a": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.7/payradar-1.3.7-github-arm64-v8a.apk",
-          "armeabi-v7a": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.7/payradar-1.3.7-github-armeabi-v7a.apk"
-        },
-        "universal_apk": "https://raw.githubusercontent.com/payradar-app/releases/refs/heads/master/1.3.7/payradar-1.3.7-github-universal.apk"
     }
 ]
